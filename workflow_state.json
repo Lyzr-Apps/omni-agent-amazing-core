@@ -1,0 +1,31 @@
+{
+  "status": "blocked",
+  "reason": "MCP tool parameter serialization bug - cannot pass dict objects for response_format, voice_config, image_output_config",
+  "workflow_created": true,
+  "knowledge_base_created": true,
+  "agent_created": false,
+  "rag_config": {
+    "rag_id": "698c2c8cf37d9ff240372806",
+    "rag_name": "omnichannelsupportkbtlk2",
+    "description": "Knowledge base for customer service containing product information, policies, FAQs, and service guidelines"
+  },
+  "pending_agent": {
+    "name": "Omni-Channel Support Agent",
+    "description": "Handles customer inquiries across chat and voice channels, searches business knowledge base to provide accurate, consistent responses about products, policies, and services",
+    "provider": "openai",
+    "model": "gpt-4.1",
+    "temperature": 0.4,
+    "top_p": 0.95,
+    "capabilities": {
+      "knowledge_base": true,
+      "voice": true,
+      "chat": true
+    }
+  },
+  "error_details": {
+    "tool": "create_lyzr_agent_with_knowledge_base",
+    "error_type": "dict_type validation error",
+    "parameter": "response_format",
+    "message": "Input should be a valid dictionary - tool receives JSON string instead of dict object"
+  }
+}

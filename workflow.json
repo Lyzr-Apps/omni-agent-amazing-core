@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "omnichannel_agent",
+      "type": "Agent",
+      "label": "Omni-Channel Support Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "omnichannel_agent"
+    },
+    {
+      "source": "omnichannel_agent",
+      "target": "output_node"
+    }
+  ]
+}
